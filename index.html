@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="zh-TW">
 
@@ -12,48 +13,102 @@
 
 <body>
 
-    <header>
+    <!-- Top Navigation -->
+    <header class="topbar">
         <h1>CP Algorithm Library</h1>
-        <p>C++ Competitive Programming Algorithm Library</p>
+
+        <div class="topbar-right">
+            <span>C++ Algorithm Documentation</span>
+        </div>
     </header>
 
-    <nav>
-        <a href="index.html">首頁 Home</a>
-        <a href="#algorithms">演算法 Algorithms</a>
-    </nav>
+    <!-- Main Layout -->
+    <div class="layout">
 
-    <main>
+        <!-- Sidebar -->
+        <aside class="sidebar">
 
-        <section>
-            <h2>歡迎 Welcome</h2>
+            <h2>Documentation</h2>
 
-            <p>
-                這是一個整理 C++ 演算法的學習資料庫。
-            </p>
+            <h3>Getting Started</h3>
+            <a href="#introduction">Introduction</a>
 
-            <p>
-                A learning library for C++ algorithms
-                and competitive programming.
-            </p>
-        </section>
+            <h3>Algorithms</h3>
+            <a href="#sorting">Sorting</a>
+            <a href="#dp">Dynamic Programming</a>
+            <a href="#graph">Graph Theory</a>
+            <a href="#segment-tree">Segment Tree</a>
+            <a href="#divide">Divide and Conquer</a>
 
-        <section id="algorithms">
-            <h2>演算法分類 Algorithm Categories</h2>
+        </aside>
 
-            <ul>
-                <li>Sorting 排序</li>
-                <li>Dynamic Programming 動態規劃</li>
-                <li>Graph Theory 圖論</li>
-                <li>Segment Tree 線段樹</li>
-                <li>Divide and Conquer 分治法</li>
-            </ul>
-        </section>
+        <!-- Main Content -->
+        <main class="content">
 
-    </main>
+            <section id="introduction">
+                <h2>Welcome | 歡迎</h2>
 
-    <footer>
-        <p>CP Algorithm Library © 2026</p>
-    </footer>
+                <p>
+                    Welcome to CP Algorithm Library!
+                </p>
+
+                <p>
+                    這是一個專門整理 C++ 演算法的學習資料庫。
+                </p>
+            </section>
+
+            <section id="sorting">
+                <h2>Sorting | 排序</h2>
+                <p>
+                    Sorting algorithms arrange data
+                    in a specific order.
+                </p>
+                <p>整理各種排序演算法及其實作。</p>
+            </section>
+
+            <section id="dp">
+                <h2>Dynamic Programming | 動態規劃</h2>
+                <p>
+                    Dynamic Programming solves problems
+                    by combining smaller subproblems.
+                </p>
+                <p>包含背包問題、LCS、區間 DP 等。</p>
+            </section>
+
+            <section id="graph">
+                <h2>Graph Theory | 圖論</h2>
+                <p>
+                    Graph algorithms deal with vertices
+                    and edges.
+                </p>
+                <p>Dijkstra、Bellman-Ford、Floyd-Warshall。</p>
+            </section>
+
+            <section id="segment-tree">
+                <h2>Segment Tree | 線段樹</h2>
+                <p>
+                    A data structure for efficient
+                    range queries and updates.
+                </p>
+                <p>包含一般線段樹、Lazy Propagation 等。</p>
+            </section>
+
+            <section id="divide">
+                <h2>Divide and Conquer | 分治法</h2>
+                <p>
+                    Divide a problem into smaller
+                    subproblems and combine their results.
+                </p>
+                <p>包含 Merge Sort、Quick Sort 等。</p>
+            </section>
+
+            <footer>
+                CP Algorithm Library © 2026
+            </footer>
+
+        </main>
+
+    </div>
 
 </body>
 </html>
