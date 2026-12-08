@@ -13,67 +13,126 @@ body {
     line-height: 1.7;
 }
 
-/* ===== Header ===== */
+/* ===== Topbar ===== */
 
-header {
+.topbar {
+    height: 70px;
+    padding: 0 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
     background-color: #1f2937;
-    padding: 35px 20px;
-    text-align: center;
     border-bottom: 1px solid #374151;
 }
 
-header h1 {
+.topbar h1 {
     color: #60a5fa;
-    margin-bottom: 5px;
+    font-size: 22px;
 }
 
-header p {
+.topbar-right {
     color: #9ca3af;
+    font-size: 14px;
 }
 
-/* ===== Navigation ===== */
+/* ===== Main Layout ===== */
 
-nav {
+.layout {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    min-height: calc(100vh - 70px);
+}
+
+/* ===== Sidebar ===== */
+
+.sidebar {
     background-color: #1f2937;
-    padding: 15px;
-    text-align: center;
+    border-right: 1px solid #374151;
+    padding: 25px 20px;
 }
 
-nav a {
+.sidebar h2 {
+    font-size: 18px;
+    color: #60a5fa;
+}
+
+.sidebar h3 {
+    font-size: 13px;
+    color: #9ca3af;
+    margin-top: 25px;
+}
+
+.sidebar a {
+    display: block;
     color: #d1d5db;
     text-decoration: none;
-    margin: 0 15px;
+    padding: 7px 10px;
+    border-radius: 5px;
 }
 
-nav a:hover {
+.sidebar a:hover {
+    background-color: #374151;
     color: #60a5fa;
 }
 
-/* ===== Main ===== */
+/* ===== Content ===== */
 
-main {
-    max-width: 1000px;
-    margin: 40px auto;
-    padding: 0 25px;
+.content {
+    padding: 40px;
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
 }
 
-section {
+.content section {
     background-color: #1f2937;
-    padding: 25px;
-    margin-bottom: 25px;
     border: 1px solid #374151;
     border-radius: 10px;
+    padding: 25px;
+    margin-bottom: 25px;
 }
 
-h2 {
+.content h2 {
     color: #60a5fa;
+}
+
+.content p {
+    color: #d1d5db;
 }
 
 /* ===== Footer ===== */
 
 footer {
     text-align: center;
-    padding: 25px;
     color: #9ca3af;
-    border-top: 1px solid #374151;
+    padding: 30px;
+}
+
+/* ===== Responsive ===== */
+
+@media (max-width: 700px) {
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        border-right: none;
+        border-bottom: 1px solid #374151;
+    }
+
+    .content {
+        padding: 20px;
+    }
+
+    .topbar {
+        padding: 0 15px;
+    }
+
+    .topbar-right {
+        display: none;
+    }
+
 }
