@@ -111,4 +111,52 @@
     </div>
 
 </body>
+
+<script>
+
+// 取得所有內容區塊
+const sections = document.querySelectorAll(".content section");
+
+// 取得 Sidebar 所有連結
+const navLinks = document.querySelectorAll(".sidebar a");
+
+// 更新目前選中的導覽連結
+function updateActiveLink() {
+
+    let currentSection = "";
+
+    sections.forEach(section => {
+
+        const sectionTop = section.getBoundingClientRect().top + window.scrollY;
+
+        if (window.scrollY >= sectionTop - 160) {
+            currentSection = section.id;
+        }
+
+    });
+
+    navLinks.forEach(link => {
+
+        link.classList.remove("active");
+
+        if (link.getAttribute("href") === "#" + currentSection) {
+            link.classList.add("active");
+        }
+
+    });
+
+}
+
+// 監聽網頁的捲動
+window.addEventListener("scroll", updateActiveLink);
+
+// 網頁載入時也執行一次
+updateActiveLink();
+
+</script>
+
+
+
+
+    
 </html>
